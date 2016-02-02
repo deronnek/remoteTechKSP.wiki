@@ -1,5 +1,13 @@
 # Conventions
 
+## Satellite Naming
+
+(Proposal)
+
+[type]-[body]-[orbit]#
+
+E.g., the first communication satellite orbiting Mun in a circular polar orbit would be CS-Mun-P1. Equatorial orbit would be E1, eccentric orbit adds "x", e.g. CS-Kerbin-PX1
+
 ## Action Groups
 
 | Group # | Function |
